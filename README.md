@@ -2,12 +2,6 @@
 
 Course project repository for **KC33503 Chemical Engineering Computation** (Semester 1, 2026/2027), supporting our presentation on **Optimization of CSTR Operating Parameters and Reactor Volume for Efficient Contaminant Degradation**.
 
-## Overview
-This repository contains the MATLAB `fmincon` (SQP) implementation used to optimize the operating parameters of Continuous Stirred Tank Reactor (CSTR), such as reactor volume (`V`), space time (`tau`), space velocity (`Sv`), and heat generation per unit volume (`q`) against datas from Yiga et al. (2025).
-
-## Reference
-- Yiga, F., Iregbu, P. O., Okwu, K. C., & Agbara, J. O. (2025). *Optimization of CSTR Reactor Designs for Efficient Bioremediation of Hydrocarbon-Contaminated Water*. International Research Journal of Advanced Engineering and Science, 10(2), 75–79.
-
 ## Group Members
 - Nur Iman Insyirah Binti Mohamad Bakri (BK24110101)
 - Anggelly Cherryna Terry (BK24110212)
